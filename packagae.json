@@ -1,0 +1,17 @@
+{
+  "name": "dx-automation-bot",
+  "version": "1.0.0",
+  "description": "Automated DX delivery creation using Shopify + Google Sheet + Puppeteer",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "puppeteer": "^23.3.1",
+    "express": "^4.19.2",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.5"
+  }
+}
