@@ -10,3 +10,7 @@ node_modules/
 # OS junk files
 .DS_Store
 Thumbs.db
+# Ignore environment and credential files
+*.env
+*.env.*
+*.json
