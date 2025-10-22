@@ -1,0 +1,12 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# Google Cloud credentials
+*.json
+
+# OS junk files
+.DS_Store
+Thumbs.db
